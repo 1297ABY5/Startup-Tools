@@ -200,6 +200,7 @@ A list of free startup deals, trials and tools
 [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/): 40 free US trade calculators for pricing, tax, profit, and invoices.  
 [Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker): Compare startup credit requirements and get an application checklist.  
 [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Estimate UK bridging-loan costs, net proceeds, and repayments.  
+[Bid/No-Bid Decision Checklist](https://github.com/1297ABY5/bid-no-bid-decision-checklist): Markdown checklist for deciding whether a tender or RFP is worth bidding on, with 5 knockout checks, 12 weighted criteria and GO, CONDITIONAL or NO-GO thresholds.  
 
 ### 📢 Marketing:  
 [Kit](https://kit.co): Create a kit "Share products" for creators  
